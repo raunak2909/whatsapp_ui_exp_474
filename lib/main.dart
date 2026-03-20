@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:whatsapp_ui_exp_474/channel_detail_page.dart';
 
 import 'home_page.dart';
 
